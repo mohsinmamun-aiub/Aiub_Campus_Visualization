@@ -42,7 +42,7 @@ This is an OpenGL/GLUT project that lets you change the environment of three bui
    `Settings` → `Compiler` → `Linker settings` → Add `-lopengl32 -lglu32 -lfreeglut` (Windows) or as per your setup.
 3. Build and run (F9 or `Build → Run`).
 
-## Project Contents
+# Project Contents
 - `main.cpp` – the GLUT source code
 - `AIUB visualization in graphic design.cbp` – Code::Blocks project file
 - `bin/` – compiled executable
